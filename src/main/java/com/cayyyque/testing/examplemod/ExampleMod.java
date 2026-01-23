@@ -1,6 +1,7 @@
 package com.cayyyque.testing.examplemod;
 
 import com.cayyyque.testing.examplemod.blocks.CyBlocks;
+import com.cayyyque.testing.examplemod.items.CyCreativeTab;
 import com.cayyyque.testing.examplemod.items.CyItems;
 import com.mojang.logging.LogUtils;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -38,6 +39,9 @@ public class ExampleMod
 
         // Register ourselves for server and other game events we are interested in
         MinecraftForge.EVENT_BUS.register(this);
+
+        //Registrar a nossa creative mode tab
+        CyCreativeTab.registerEventBus(modEventBus);
 
         //Registrar o conteúdo do nosso mod
         CyItems.registerEventBus(modEventBus);

@@ -1,4 +1,7 @@
 {
   "item.cayyyquetestingmod.destroyer_sword": "Destroyer Sword",
-  "block.cayyyquetestingmod.destroyer_block": "Destroyer Block"
+  "item.cayyyquetestingmod.destroyer_hammer": "Destroyer Hammer",
+  "block.cayyyquetestingmod.destroyer_block": "Destroyer Block",
+
+  "creativetab.cayyyquetestingmod.items_tab": "Cy Items"
 }
