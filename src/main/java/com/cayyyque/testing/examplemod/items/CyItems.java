@@ -12,13 +12,12 @@ public class CyItems {
     public static final DeferredRegister<Item> ITEMS_REGISTER =
             DeferredRegister.create(ForgeRegistries.ITEMS, ExampleMod.MOD_ID);
 
-    //Agora vasmo registrar os nossos itens no nosso registrador de itens
+    //Agora vamos registrar os nossos itens no nosso registrador de itens
     public static final RegistryObject<Item> DESTROYER_SWORD =
             ITEMS_REGISTER.register("destroyer_sword", () -> new Item(new Item.Properties()));
 
-
     //Encaminhar os registradores de itens para o eventBus do nosso mod
-    public static void registerDefferedRegisters(IEventBus eventBus){
+    public static void registerEventBus(IEventBus eventBus){
         ITEMS_REGISTER.register(eventBus);
     }
 }
